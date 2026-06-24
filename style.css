@@ -1,0 +1,113 @@
+.all {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  font-size: large;
+  font-weight: 500;
+}
+#data-container {
+  border: 3px solid black;
+  font-size: large;
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  width: 400px;
+  padding: 2rem;
+  overflow-x: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  flex-wrap: nowrap;
+  border-radius: 1rem;
+  border: 2px solid #2a4735;
+  border-radius: 12px;
+  box-shadow:
+    4px 4px 12px #122018,
+    -2px -2px 8px rgba(255, 255, 255, 0.05);
+}
+#data-container::-webkit-scrollbar {
+  display: none;
+}
+#box {
+  gap: 1vh;
+  width: 265px;
+  flex-direction: column;
+}
+#outerbox {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1rem;
+}
+p {
+  margin: 0px;
+}
+body {
+  padding: 0px 31px;
+  min-height: 100vh;
+  align-items: center;
+  font-family: sans-serif;
+  background: linear-gradient(145deg, #aa3cd6, #1b92dc);
+}
+#Bookints {
+  gap: 0.75vw;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+#btncont {
+  display: flex;
+  gap: 1rem;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+.abtn {
+  height: 45px;
+  width: 100%;
+}
+input {
+  width: 250px;
+  padding: 12px 20px;
+  border: 1px solid #2a4735;
+  border-radius: 12px;
+  /* background-color: #243d2e; */
+  background: linear-gradient(135deg, #0091be 0%, #6001a3 100%);
+  /* background: linear-gradient(135deg, #21596a 0%, #8d36cb 100%); */
+  color: #ecf3ee;
+  font-size: 16px;
+  box-shadow:
+    inset 3px 3px 6px #15241b,
+    inset -3px -3px 6px #2d4c37;
+  transition: all 0.3s ease;
+  outline: none;
+}
+input::placeholder {
+  color: #2d0219;
+}
+input:focus {
+  color: black;
+  background: linear-gradient(135deg, #0091be 0%, #6001a3 100%);
+  border-color: #a85fa3;
+}
+button {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e3326;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #1b92dc, #aa3cd6);
+  box-shadow:
+    4px 4px 12px #122018,
+    -2px -2px 8px rgba(255, 255, 255, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+button:hover {
+  background: linear-gradient(145deg, #aa3cd6, #1b92dc);
+  box-shadow: 2px 2px 6px #122018;
+}
+button:active {
+  box-shadow:
+    inset 3px 3px 8px #687396,
+    inset -2px -2px 5px rgba(255, 255, 255, 0.2);
+}
