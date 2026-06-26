@@ -46,7 +46,7 @@ body {
   min-height: 100vh;
   align-items: center;
   font-family: sans-serif;
-  background: linear-gradient(145deg, #aa3cd6, #1b92dc);
+  background: linear-gradient(246deg, #c88ce0, #1b92dc);
 }
 #Bookints {
   gap: 0.75vw;
@@ -64,30 +64,7 @@ body {
   height: 45px;
   width: 100%;
 }
-input {
-  width: 250px;
-  padding: 12px 20px;
-  border: 1px solid #2a4735;
-  border-radius: 12px;
-  /* background-color: #243d2e; */
-  background: linear-gradient(135deg, #0091be 0%, #6001a3 100%);
-  /* background: linear-gradient(135deg, #21596a 0%, #8d36cb 100%); */
-  color: #ecf3ee;
-  font-size: 16px;
-  box-shadow:
-    inset 3px 3px 6px #15241b,
-    inset -3px -3px 6px #2d4c37;
-  transition: all 0.3s ease;
-  outline: none;
-}
-input::placeholder {
-  color: #2d0219;
-}
-input:focus {
-  color: black;
-  background: linear-gradient(135deg, #0091be 0%, #6001a3 100%);
-  border-color: #a85fa3;
-}
+
 button {
   padding: 12px 28px;
   font-size: 16px;
@@ -96,18 +73,59 @@ button {
   cursor: pointer;
   border: none;
   border-radius: 12px;
-  background: linear-gradient(145deg, #1b92dc, #aa3cd6);
+  background: linear-gradient(145deg, #1b92dc, #cd8ae8);
   box-shadow:
     4px 4px 12px #122018,
     -2px -2px 8px rgba(255, 255, 255, 0.05);
   transition: all 0.2s ease-in-out;
 }
 button:hover {
-  background: linear-gradient(145deg, #aa3cd6, #1b92dc);
+  background: linear-gradient(145deg, #cd8ae8, #1b92dc);
   box-shadow: 2px 2px 6px #122018;
 }
 button:active {
   box-shadow:
     inset 3px 3px 8px #687396,
     inset -2px -2px 5px rgba(255, 255, 255, 0.2);
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 4px 30px rgba(0, 0, 0, 0.15),
+    0 0 0 4px rgba(255, 255, 255, 0.2);
+}
+input {
+  width: 100%;
+  padding: 14px 16px;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  color: #ffffff;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 4px 30px rgba(0, 0, 0, 0.15),
+    0 0 0 4px rgba(255, 255, 255, 0.2);
+}
+input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: rgba(255, 255, 255, 0.05);
 }
